@@ -1,0 +1,25 @@
+
+### Java Fundamentals –
+
+1. **JDK (Java Development Kit)** – A software package containing compiler (`javac`), debugger, libraries, and tools required to develop, compile, and run Java programs.  
+2. **JRE (Java Runtime Environment)** – Provides JVM, core libraries, and other components needed to run Java applications but does not include development tools.  
+3. **JIT Compiler** – Converts bytecode into native machine code at runtime, improving performance by avoiding repeated interpretation.  
+4. **Adaptive Optimizer** – Monitors program execution and dynamically optimizes frequently used code paths for better speed.  
+5. **Class Loader** – Part of JVM that loads classes into memory when required, supporting dynamic linking and modularity.  
+6. **Byte Code Verifier** – Ensures bytecode follows Java’s safety rules (no illegal code, stack overflows, or memory violations) before execution.  
+7. **Compiler** – Translates Java source code into bytecode (`.class` files) that JVM can understand.  
+8. **Interpreter** – Executes bytecode line by line, enabling platform independence.  
+9. **Compiler vs Interpreter** – Compiler translates entire source code before execution; Interpreter executes code step by step, making debugging easier.  
+10. **Components of JVM** – Class Loader, Runtime Data Areas (heap, stack), Execution Engine (interpreter + JIT), and Native Libraries.  
+11. **Platform Independent** – Java programs run on any operating system with JVM, without recompilation.  
+12. **How Java achieves it** – Source code → Compiler → Bytecode → JVM executes bytecode on any platform.  
+13. **Access command line arguments** – Through `String[] args` parameter in the `main()` method.  
+14. **Data types & sizes** – byte (1B), short (2B), int (4B), long (8B), float (4B), double (8B), char (2B), boolean (1 bit).  
+15. **Declare array** – Example: `int[] arr = new int[5];` or `int[] arr = {1,2,3};`.  
+16. **Find length of array** – Using `arr.length` property.  
+17. **PATH variable** – Tells OS where to find executables like `javac` and `java`.  
+18. **CLASSPATH variable** – Specifies location of `.class` files and external libraries needed by Java programs.  
+19. **Assign PATH/CLASSPATH** – Done via environment variable settings in OS (e.g., System Properties → Environment Variables).  
+20. **Features of Java** – Simple, Object-Oriented, Secure, Portable, Robust, Multithreaded, Distributed, High Performance.  
+21. **forEach method interface** – Defined in `Iterable` interface, allowing iteration over collections.  
+22. **Parallel sort preference** – Used for large arrays where multi-threading improves performance compared to serial sort.
